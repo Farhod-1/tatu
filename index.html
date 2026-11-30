@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tatu privacy and support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0a0a;--ink:#f3ede3;--mut:#a39a90;--line:#262221;--paper:#efe8dc;--paper-ink:#1b1715;--red:#c72836}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ink);text-decoration-color:var(--red);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,18px)}
+header{background:radial-gradient(120% 90% at 50% -20%,#4a0e15 0%,var(--bg) 70%);padding:clamp(36px,6vw,72px) 0 28px}
+.brand{font:600 13px/1 Inter,sans-serif;letter-spacing:.32em;color:var(--mut)}
+h1{font:600 clamp(34px,6vw,50px)/1.05 Fraunces,Georgia,serif;margin:14px 0 10px;text-wrap:balance}
+.lead{color:var(--mut);margin:0;max-width:56ch}
+nav{position:sticky;top:0;z-index:2;background:rgba(11,10,10,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav a{flex:none;text-decoration:none;font-weight:500;font-size:14px;padding:10px 16px;border-radius:99px;color:var(--ink);min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{background:#1a1716}
+.card{background:linear-gradient(180deg,#f6f1e7,#e2d8c7);color:var(--paper-ink);border-radius:22px;padding:clamp(22px,4vw,34px);margin:28px 0 8px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.card svg{width:76px;height:76px}
+.card h2{font:600 clamp(22px,3.4vw,28px)/1.15 Fraunces,Georgia,serif;margin:0 0 6px}
+.card p{margin:0;color:#4a413b}
+section{padding:40px 0 8px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2.sec{font:600 32px/1.1 Fraunces,Georgia,serif;margin:0 0 6px}
+.meta{color:var(--mut);font-size:14px;margin:0 0 22px}
+h3{font:600 19px/1.3 Fraunces,Georgia,serif;margin:28px 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+ul{margin:0 0 12px;padding-left:20px;max-width:66ch}
+li{margin:4px 0}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 6px}
+.fact{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#121010}
+.fact b{display:block;font-weight:600}
+.fact span{color:var(--mut);font-size:14px}
+details{border:1px solid var(--line);border-radius:14px;margin:10px 0;background:#121010}
+summary{cursor:pointer;padding:16px 18px;font-weight:600;list-style:none;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--red);font-weight:600}
+details[open] summary::after{content:"\2212"}
+details>div{padding:0 18px 14px;color:#d8d0c5}
+.contact{background:#151212;border:1px solid var(--line);border-left:3px solid var(--red);border-radius:14px;padding:18px 20px;margin:18px 0}
+footer{color:var(--mut);font-size:13px;padding:36px 0 48px}
+@media(max-width:600px){.card{grid-template-columns:1fr}.card svg{width:60px;height:60px}.facts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">TATU</div>
+    <h1>Privacy and support</h1>
+    <p class="lead">Tatu lets you try tattoo designs on your body through your iPhone camera. This page explains what happens to your data and how to get help.</p>
+  </div>
+</header>
+<nav aria-label="Sections"><div class="wrap"><a href="#privacy">Privacy policy</a><a href="#support">Support</a><a href="#contact">Contact</a></div></nav>
+
+<main class="wrap">
+  <div class="card" role="note">
+    <svg viewBox="0 0 80 80" aria-hidden="true"><rect x="14" y="8" width="52" height="64" rx="12" fill="none" stroke="#1b1715" stroke-width="4"/><path d="M40 26c-7 0-11 4-11 9v6h22v-6c0-5-4-9-11-9z" fill="none" stroke="#c72836" stroke-width="4" stroke-linejoin="round"/><rect x="26" y="40" width="28" height="18" rx="4" fill="#c72836"/><circle cx="40" cy="49" r="3" fill="#f3ede3"/></svg>
+    <div>
+      <h2>Nothing leaves your iPhone</h2>
+      <p>Tatu has no accounts, no servers, no ads and no analytics. The camera picture is processed on your phone and never sent anywhere.</p>
+    </div>
+  </div>
+
+  <section id="privacy">
+    <h2 class="sec">Privacy policy</h2>
+    <p class="meta">Effective 30 November 2026 · Applies to the Tatu app for iPhone</p>
+
+    <div class="facts">
+      <div class="fact"><b>Data collected</b><span>None</span></div>
+      <div class="fact"><b>Tracking</b><span>None</span></div>
+      <div class="fact"><b>Account needed</b><span>No</span></div>
+      <div class="fact"><b>Data sold or shared</b><span>Never</span></div>
+    </div>
+
+    <h3>Who we are</h3>
+    <p>Tatu is made by Farxod Qarshiyev, an independent developer, who is responsible for this policy.</p>
+
+    <h3>The camera</h3>
+    <p>Tatu uses your camera to find your body and draw the tattoo on your skin, live. This uses Apple's on-device body tracking and person detection. Camera frames are processed in your iPhone's memory and are not recorded, stored or uploaded, unless you take a photo.</p>
+
+    <h3>Photos you take and designs you upload</h3>
+    <ul>
+      <li>Try-on photos you take are kept inside the app in "Your try-ons". They are saved to your photo library only when you tap Save.</li>
+      <li>Designs you upload stay inside the app.</li>
+      <li>When iCloud sync is available, these files are stored in your own private iCloud account so they appear on your other iPhones. The developer cannot see them.</li>
+      <li>You can delete any photo or design in the app. Deleting the app removes everything stored on that iPhone.</li>
+    </ul>
+
+    <h3>Purchases</h3>
+    <p>Tatu Premium is sold by Apple through the App Store. Apple handles payment, and the app never receives your payment details. The app only checks with Apple whether your subscription is active.</p>
+
+    <h3>Free try-on count</h3>
+    <p>The app stores the number of free try-ons used in your iPhone's Keychain. It is a single number and is not linked to you.</p>
+
+    <h3>Children</h3>
+    <p>Tatu is not directed at children and collects no data from anyone, including children.</p>
+
+    <h3>Changes</h3>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+  </section>
+
+  <section id="support">
+    <h2 class="sec">Support</h2>
+    <p class="meta">Answers to common questions</p>
+
+    <details><summary>The tattoo doesn't appear on my arm</summary><div>
+      <p>Keep your shoulder and the whole arm in the picture, and use good, even light. The status at the top turns green when your body is found. If it stays orange, step back a little.</p>
+    </div></details>
+    <details><summary>The tattoo shows on my clothes or is cut off</summary><div>
+      <p>"Skin fit" keeps ink on bare skin only. In unusual light it can be too strict or too loose. Tap Skin fit to switch it off and place the tattoo by hand.</p>
+    </div></details>
+    <details><summary>How do I move, resize or turn the tattoo?</summary><div>
+      <p>Drag to move it, pinch to resize and twist two fingers to turn it. Use the Size and Ink sliders for fine control. "Follow" switches automatic tracking on or off.</p>
+    </div></details>
+    <details><summary>How many free try-ons do I get?</summary><div>
+      <p>Three. One is used each time you open the camera. Tatu Premium gives unlimited try-ons.</p>
+    </div></details>
+    <details><summary>How do I cancel Tatu Premium?</summary><div>
+      <p>Open the Settings app on your iPhone, tap your name, then Subscriptions, then Tatu. You can also go to Tatu › Settings › Manage subscription. Cancel at least 24 hours before the renewal date to avoid the next charge.</p>
+    </div></details>
+    <details><summary>I bought Premium but the app doesn't show it</summary><div>
+      <p>Make sure you are signed in with the same Apple ID you paid with, then tap Restore purchases on the Premium screen or in Tatu › Settings.</p>
+    </div></details>
+    <details><summary>How do I get a refund?</summary><div>
+      <p>Refunds are handled by Apple. Request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    </div></details>
+    <details><summary>Will my designs move to my new iPhone?</summary><div>
+      <p>Your subscription moves with your Apple ID automatically. Saved designs and try-ons move with iCloud once sync is available in the app.</p>
+    </div></details>
+  </section>
+
+  <section id="contact">
+    <h2 class="sec">Contact</h2>
+    <div class="contact">
+      <p><b>Farxod Qarshiyev</b>, developer of Tatu</p>
+      <p style="margin:0">Questions, problems or feedback: <a href="https://github.com/Farhod-1/tatu/issues/new">open a support request</a>.</p>
+    </div>
+    <p>Terms of use: Tatu uses Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">standard licence agreement</a>.</p>
+  </section>
+</main>
+<footer><div class="wrap">Tattoo designs in the app are from Openclipart and are in the public domain (CC0).</div></footer>
+</body>
+</html>
